@@ -28,5 +28,11 @@
         "key": "zodiac7",
         "expirydate": "15-06-2029",
         "Allowoffline": false
+    },
+{
+        "device_id": "a9574288038d889f",
+        "key": "nexpro1018",
+        "expirydate": "15-06-2029",
+        "Allowoffline": false
     }
 ]
