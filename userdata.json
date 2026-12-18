@@ -58,5 +58,11 @@
         "key": "nexpro7799",
         "expirydate": "15-06-2029",
         "Allowoffline": false
+    },
+{
+        "device_id": "0ba27f4900510bb9",
+        "key": "nexpro77",
+        "expirydate": "15-06-2029",
+        "Allowoffline": false
     }
 ]
